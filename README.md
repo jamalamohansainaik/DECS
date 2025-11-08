@@ -1,8 +1,8 @@
-# 🔑 Key-Value Store (C++ | LRU Cache | PostgreSQL)
+# Key-Value Store (C++ | LRU Cache | PostgreSQL)
 
 A simple **client-server key-value store** built in **C++17**, featuring an **LRU cache** for fast access and a **PostgreSQL database** for persistent storage.
 
-## ⚙️ Features
+## Features
 
 * REST API: `/set`, `/get`, `/del`
 * LRU caching for fast lookups
@@ -12,7 +12,7 @@ A simple **client-server key-value store** built in **C++17**, featuring an **LR
 
 ---
 
-## 🏗️ Run Instructions
+## Run Instructions
 
 ```bash
 # Compile
@@ -28,7 +28,7 @@ g++ kv_client.cpp -o kv_client -pthread -std=c++17
 
 ---
 
-## 🗄️ Database Setup
+## Database Setup
 
 ```sql
 CREATE DATABASE kvstore;
@@ -40,7 +40,7 @@ CREATE TABLE kv_store (
 
 ---
 
-## 🧠 Overview
+## Overview
 
 The client sends HTTP requests to the server.
 The server checks the **LRU cache** first — if the key is missing, it fetches data from **PostgreSQL**, updates the cache, and returns the result.
